@@ -78,12 +78,26 @@ pedrqca@inatel:~$ status
       <a href="https://todq-list.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
       <a href="https://github.com/pedrqca/todq-list"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
     </td>
-    <td width="50%" valign="middle" align="center">
-      <h3>🚧 More on the way</h3>
-      <p>Always building something new.<br/>Check out the rest on my <a href="https://github.com/pedrqca?tab=repositories">repositories</a>.</p>
+    <td width="50%" valign="top">
+      <h3>📡 <a href="https://github.com/pedrqca/synapq">SynapQ</a></h3>
+      <b>Telecom &amp; IoT Infrastructure Landing Page</b>
+      <p>A fictional B2B telecom company site with an interactive equipment catalog, technical quick-view modal, PDF datasheets generated with jsPDF, and a quote simulator.</p>
+      <img src="https://img.shields.io/badge/React-171717?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Vite-171717?style=flat-square&logo=vite&logoColor=646CFF" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-171717?style=flat-square&logo=tailwindcss&logoColor=06B6D4" />
+      <img src="https://img.shields.io/badge/JavaScript-171717?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+      <br/><br/>
+      <a href="https://synapq.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+      <a href="https://github.com/pedrqca/synapq"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
     </td>
   </tr>
 </table>
+
+<div align="center">
+
+🚧 **More on the way.** Always building something new. Check out the rest on my [repositories](https://github.com/pedrqca?tab=repositories).
+
+</div>
 
 <br/>
 
