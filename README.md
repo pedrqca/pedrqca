@@ -87,7 +87,7 @@ pedrqca@inatel:~$ status
       <img src="https://img.shields.io/badge/Tailwind_CSS-171717?style=flat-square&logo=tailwindcss&logoColor=06B6D4" />
       <img src="https://img.shields.io/badge/JavaScript-171717?style=flat-square&logo=javascript&logoColor=F7DF1E" />
       <br/><br/>
-      <a href="https://synapq.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+      <a href="https://synapq-tel.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
       <a href="https://github.com/pedrqca/synapq"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
     </td>
   </tr>
