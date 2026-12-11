@@ -124,8 +124,7 @@ pedrqca@inatel:~$ status
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=pedrqca&show_icons=true&hide_border=true&cache_seconds=86400&bg_color=0A0A0A&title_color=CCFF00&icon_color=CCFF00&text_color=F5F5F5&ring_color=CCFF00" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrqca&layout=compact&hide_border=true&cache_seconds=86400&langs_count=6&bg_color=0A0A0A&title_color=CCFF00&text_color=F5F5F5" alt="Top languages" />
+<img src="https://streak-stats.demolab.com/?user=pedrqca&theme=dark&hide_border=true&background=0A0A0A&ring=CCFF00&fire=CCFF00&currStreakLabel=CCFF00&currStreakNum=F5F5F5&sideNums=F5F5F5&sideLabels=A3A3A3&dates=A3A3A3&stroke=292929" alt="GitHub streak stats" />
 
 </div>
 
