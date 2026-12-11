@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:0A66C2&height=220&section=header&text=Pedro%20Henrique&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Computer%20Engineering%20Student%20%C2%B7%20Software%20Developer&descSize=18&descAlignY=58" alt="Pedro Henrique banner" width="100%" />
 
 <a href="https://github.com/pedrqca">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=640&lines=Building+software%2C+exploring+systems;Turning+ideas+into+products;Full-Stack+%C2%B7+Backend+%C2%B7+Embedded+%C2%B7+HealthTech" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=640&lines=Building+software%2C+exploring+systems;Turning+ideas+into+products;Full-Stack+%C2%B7+Backend+%C2%B7+Embedded" alt="Typing animation" />
 </a>
 
 <br/>
@@ -20,7 +20,7 @@
 
 Hi, I'm **Pedro Henrique** 👋 — a **Computer Engineering student at Inatel** passionate about software development and the intersection of software, hardware, and technology.
 
-I enjoy building **full-stack applications**, designing **intuitive interfaces**, and exploring how **software architecture** and engineering principles turn ideas into reliable products. I'm also drawn to **embedded systems**, **electronics**, and **technology applied to healthcare**.
+I enjoy building **full-stack applications**, designing **intuitive interfaces**, and exploring how **software architecture** and engineering principles turn ideas into reliable products. I'm also drawn to **embedded systems** and **electronics**.
 
 ```text
 pedrqca@inatel:~$ cat focus.txt
@@ -28,8 +28,7 @@ pedrqca@inatel:~$ cat focus.txt
  ├── Software Engineering
  ├── Full-Stack Development
  ├── Backend & System Design
- ├── Embedded Systems
- └── Health Technology
+ └── Embedded Systems
 
 pedrqca@inatel:~$ status
  ▸ BUILDING · LEARNING · ITERATING
