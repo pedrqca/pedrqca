@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:0A66C2&height=220&section=header&text=Pedro%20Henrique&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Computer%20Engineering%20Student%20%C2%B7%20Software%20Developer&descSize=18&descAlignY=58" alt="Pedro Henrique banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,100:292929&height=220&section=header&text=Pedro%20Henrique&fontSize=52&fontColor=CCFF00&fontAlignY=38&animation=fadeIn&desc=Computer%20Engineering%20Student%20%C2%B7%20Software%20Developer&descSize=18&descAlignY=58" alt="Pedro Henrique banner" width="100%" />
 
 <a href="https://github.com/pedrqca">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=640&lines=Building+software%2C+exploring+systems;Turning+ideas+into+products;Full-Stack+%C2%B7+Backend+%C2%B7+Embedded" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=CCFF00&center=true&vCenter=true&width=640&lines=Building+software%2C+exploring+systems;Turning+ideas+into+products;Full-Stack+%C2%B7+Backend+%C2%B7+Embedded" alt="Typing animation" />
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-pedrqca.dev-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pedrqca.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedrqca/)
-[![GitHub](https://img.shields.io/badge/GitHub-pedrqca-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pedrqca)
+[![Portfolio](https://img.shields.io/badge/Portfolio-pedrqca.dev-CCFF00?style=for-the-badge&logo=googlechrome&logoColor=0A0A0A)](https://pedrqca.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-CCFF00?style=for-the-badge&logo=linkedin&logoColor=0A0A0A)](https://www.linkedin.com/in/pedrqca/)
+[![GitHub](https://img.shields.io/badge/GitHub-pedrqca-292929?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pedrqca)
 
 </div>
 
@@ -44,24 +44,24 @@ pedrqca@inatel:~$ status
       <h3>🛍️ <a href="https://clothestore-phi.vercel.app/">CLOTHESTORE</a></h3>
       <b>Full-Stack Streetwear E-commerce</b>
       <p>Built to explore full-stack development, REST API design, database persistence, and modern frontend experiences.</p>
-      <img src="https://img.shields.io/badge/React-171717?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/TypeScript-171717?style=flat-square&logo=typescript&logoColor=3178C6" />
-      <img src="https://img.shields.io/badge/Fastify-171717?style=flat-square&logo=fastify&logoColor=white" />
-      <img src="https://img.shields.io/badge/Prisma-171717?style=flat-square&logo=prisma&logoColor=white" />
-      <img src="https://img.shields.io/badge/PostgreSQL-171717?style=flat-square&logo=postgresql&logoColor=4169E1" />
+      <img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=3178C6" />
+      <img src="https://img.shields.io/badge/Fastify-111111?style=flat-square&logo=fastify&logoColor=white" />
+      <img src="https://img.shields.io/badge/Prisma-111111?style=flat-square&logo=prisma&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=4169E1" />
       <br/><br/>
-      <a href="https://clothestore-phi.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-      <a href="https://github.com/pedrqca/CLOTHESTORE"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+      <a href="https://clothestore-phi.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-CCFF00?style=for-the-badge&logo=vercel&logoColor=0A0A0A" /></a>
+      <a href="https://github.com/pedrqca/CLOTHESTORE"><img src="https://img.shields.io/badge/Source_Code-292929?style=for-the-badge&logo=github&logoColor=white" /></a>
     </td>
     <td width="50%" valign="top">
       <h3>📸 <a href="https://aura-photography.vercel.app/">Aura Fotografia</a></h3>
       <b>Photography Website</b>
       <p>A photography-focused web experience that presents visual content through a polished interface and a cohesive visual identity.</p>
-      <img src="https://img.shields.io/badge/HTML5-171717?style=flat-square&logo=html5&logoColor=E34F26" />
-      <img src="https://img.shields.io/badge/CSS3-171717?style=flat-square&logo=css3&logoColor=1572B6" />
-      <img src="https://img.shields.io/badge/JavaScript-171717?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+      <img src="https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=E34F26" />
+      <img src="https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=1572B6" />
+      <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=F7DF1E" />
       <br/><br/>
-      <a href="https://aura-photography.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+      <a href="https://aura-photography.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-CCFF00?style=for-the-badge&logo=vercel&logoColor=0A0A0A" /></a>
     </td>
   </tr>
   <tr>
@@ -69,25 +69,25 @@ pedrqca@inatel:~$ status
       <h3>✅ <a href="https://todq-list.vercel.app/">ToDq List</a></h3>
       <b>Task Management Application</b>
       <p>A responsive task manager focused on organization and usability: custom categories, priority levels, search, filters, and persistent local data.</p>
-      <img src="https://img.shields.io/badge/React-171717?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/TypeScript-171717?style=flat-square&logo=typescript&logoColor=3178C6" />
-      <img src="https://img.shields.io/badge/Vite-171717?style=flat-square&logo=vite&logoColor=646CFF" />
-      <img src="https://img.shields.io/badge/CSS3-171717?style=flat-square&logo=css3&logoColor=1572B6" />
+      <img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=3178C6" />
+      <img src="https://img.shields.io/badge/Vite-111111?style=flat-square&logo=vite&logoColor=646CFF" />
+      <img src="https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=1572B6" />
       <br/><br/>
-      <a href="https://todq-list.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-      <a href="https://github.com/pedrqca/todq-list"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+      <a href="https://todq-list.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-CCFF00?style=for-the-badge&logo=vercel&logoColor=0A0A0A" /></a>
+      <a href="https://github.com/pedrqca/todq-list"><img src="https://img.shields.io/badge/Source_Code-292929?style=for-the-badge&logo=github&logoColor=white" /></a>
     </td>
     <td width="50%" valign="top">
       <h3>📡 <a href="https://github.com/pedrqca/synapq">SynapQ</a></h3>
       <b>Telecom &amp; IoT Infrastructure Landing Page</b>
       <p>A fictional B2B telecom company site with an interactive equipment catalog, technical quick-view modal, PDF datasheets generated with jsPDF, and a quote simulator.</p>
-      <img src="https://img.shields.io/badge/React-171717?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/Vite-171717?style=flat-square&logo=vite&logoColor=646CFF" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-171717?style=flat-square&logo=tailwindcss&logoColor=06B6D4" />
-      <img src="https://img.shields.io/badge/JavaScript-171717?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+      <img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Vite-111111?style=flat-square&logo=vite&logoColor=646CFF" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-111111?style=flat-square&logo=tailwindcss&logoColor=06B6D4" />
+      <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=F7DF1E" />
       <br/><br/>
-      <a href="https://synapq-tel.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-      <a href="https://github.com/pedrqca/synapq"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+      <a href="https://synapq-tel.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-CCFF00?style=for-the-badge&logo=vercel&logoColor=0A0A0A" /></a>
+      <a href="https://github.com/pedrqca/synapq"><img src="https://img.shields.io/badge/Source_Code-292929?style=for-the-badge&logo=github&logoColor=white" /></a>
     </td>
   </tr>
 </table>
@@ -124,8 +124,8 @@ pedrqca@inatel:~$ status
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=pedrqca&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=0A66C2&text_color=C9D1D9" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrqca&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=pedrqca&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=CCFF00&icon_color=CCFF00&text_color=F5F5F5" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrqca&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=CCFF00&text_color=F5F5F5" alt="Top languages" />
 
 </div>
 
@@ -145,14 +145,14 @@ Interested in my work or want to collaborate on a project? Let's talk.
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-pedrqca.dev-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pedrqca.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedrqca/)
-[![GitHub](https://img.shields.io/badge/GitHub-Explore_my_work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pedrqca)
+[![Portfolio](https://img.shields.io/badge/Portfolio-pedrqca.dev-CCFF00?style=for-the-badge&logo=googlechrome&logoColor=0A0A0A)](https://pedrqca.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-CCFF00?style=for-the-badge&logo=linkedin&logoColor=0A0A0A)](https://www.linkedin.com/in/pedrqca/)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore_my_work-292929?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pedrqca)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=pedrqca&style=flat-square&color=8B5CF6&label=profile+views)](https://github.com/pedrqca)
+[![Profile Views](https://komarev.com/ghpvc/?username=pedrqca&style=flat-square&color=CCFF00&label=profile+views)](https://github.com/pedrqca)
 
 **`BUILD · LEARN · BREAK · FIX · REPEAT`**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:8B5CF6&height=100&section=footer" alt="footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:292929,100:0A0A0A&height=100&section=footer" alt="footer" width="100%" />
 
 </div>
