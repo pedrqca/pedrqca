@@ -36,6 +36,36 @@ pedrqca@inatel:~$ status
 
 <br/>
 
+## `> featured_project`
+
+<div align="center">
+
+<a href="https://kovr-train.vercel.app">
+  <img src="https://raw.githubusercontent.com/pedrqca/kovr/main/public/banner.svg" alt="KOVR — Sem ruído. Só treino." width="100%" />
+</a>
+
+<h3>🏋️ <a href="https://kovr-train.vercel.app">KOVR</a> — Full-Stack Workout Tracker</h3>
+
+<p>A workout log built for speed between sets: training plans, set-by-set tracking, rest timer, training volume, streaks and history.<br/>
+REST API in Java with Spring Boot and PostgreSQL, secured with JWT, and a responsive React web app with dark and light themes.</p>
+
+  <img src="https://img.shields.io/badge/Java_21-111111?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-111111?style=flat-square&logo=springboot&logoColor=6DB33F" />
+  <img src="https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=4169E1" />
+  <img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=3178C6" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-111111?style=flat-square&logo=tailwindcss&logoColor=06B6D4" />
+  <img src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=2496ED" />
+
+<br/><br/>
+
+<a href="https://kovr-train.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-CCFF00?style=for-the-badge&logo=vercel&logoColor=0A0A0A" alt="Live demo" /></a>
+<a href="https://github.com/pedrqca/kovr"><img src="https://img.shields.io/badge/Source_Code-292929?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+
+</div>
+
+<br/>
+
 ## `> selected_projects`
 
 <table>
